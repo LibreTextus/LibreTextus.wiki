@@ -5,19 +5,19 @@ LibreTextus provides a easy to use search syntax.
 To display the Psalm 23,1 simply type:
 
 ```
-Psalm 23, 1
+Psalm 23,1
 ```
 
 or shorter
 
 ```
-Psa 23, 1
+Psa 23,1
 ```
 
 or a interval:
 
 ```
-Psa 23, 1-3
+Psa 23,1-3
 ```
 
 ## Text search
