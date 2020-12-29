@@ -1,5 +1,5 @@
 Welcome to the LibreTextus wiki!
 
 The Pages you will need as first:
-* [Searching](../Searching)
-* [TextView](../TextView)
+* [Searching](https://github.com/LibreTextus/LibreTextus/wiki/Searching)
+* [TextView](https://github.com/LibreTextus/LibreTextus/wiki/TextView)
