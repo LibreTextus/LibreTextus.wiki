@@ -22,10 +22,8 @@ The output will look like this:
 ```
 Textus Receptus NT(Strongs)
 Elberfelder 1905
-Elberfelder 1905 (2)
 Schlachter Bibel 1951 with Strong [ Default ]
 Zürcher Bibel 1931
-Schlachter 1951
 ```
 
 The default source will be marked.
